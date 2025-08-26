@@ -1,2 +1,4 @@
 Nagadevi
+
 BSC Computer Sciene
+I learned how to create a repository and push my code from local to GitHub, which helps me showcase my projects and collaborate with Others.
